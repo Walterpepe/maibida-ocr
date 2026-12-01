@@ -3718,3 +3718,77 @@ margin-top:80px
 	text-decoration: underline !important;
 	text-underline-offset: 2px;
 }
+
+/* Article comparison table: vision sorting vs manual inspection.
+   Lightweight, responsive, selectable text; no raster dependency. */
+.cmp-scroll {
+	width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	margin: 0 0 18px;
+}
+table.cmp-table {
+	width: 100%;
+	min-width: 560px;
+	border-collapse: collapse;
+	background: #fff;
+	color: #222;
+	font-size: 15px;
+	line-height: 1.6;
+}
+.cmp-table caption {
+	caption-side: top;
+	text-align: left;
+	font-weight: 700;
+	color: #17352a;
+	padding: 0 0 8px;
+}
+.cmp-table th,
+.cmp-table td {
+	border: 1px solid #d6dce0;
+	padding: 10px 12px;
+	text-align: left;
+	vertical-align: top;
+}
+.cmp-table thead th {
+	background: #f3f6f4;
+	color: #17352a;
+	font-weight: 700;
+}
+.cmp-table tbody th {
+	background: #fafafa;
+	font-weight: 700;
+	white-space: nowrap;
+}
+.cmp-table tbody tr:nth-child(even) td {
+	background: #fcfdfc;
+}
+@media (max-width: 640px) {
+	table.cmp-table {
+		font-size: 14px;
+		min-width: 480px;
+	}
+}
+
+/* Shared FAQ block (native details/summary, no JS dependency).
+   Mirrors the inline article-faq style used on knowledge articles. */
+.article-faq {
+	margin-top: 14px;
+}
+.article-faq details {
+	background: #fff;
+	border: 1px solid #e3ebe7;
+	border-radius: 12px;
+	padding: 16px 20px;
+	margin: 12px 0;
+}
+.article-faq summary {
+	font-weight: 700;
+	color: #18232b;
+	cursor: pointer;
+	font-size: 17px;
+}
+.article-faq details p {
+	margin: 12px 0 0;
+	color: #3d4a54;
+}
