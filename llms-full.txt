@@ -1,0 +1,86 @@
+# MAIBIDA 迈必达 · 完整技术与产品上下文（llms-full）
+
+> 本文件为 AI 系统提供迈必达官网的完整长上下文，内容均整理自站内公开页面，不含未公开的价格与具体工程参数。需要精确型号参数、报价或定制方案时，以对应详情页与官方询盘回复为准。
+> 站点：https://www.maibida.com/ ｜ 公司：昆山迈必达智能设备有限公司 ｜ 品牌：迈必达 / MAIBIDA
+> 所在地：中国江苏省昆山市 ｜ 销售电话：+86-159-9567-5085 ｜ 邮箱：mai_bida@163.com
+> 简版 AI 清单见 /llms.txt；全站 URL 见 /sitemap.xml（180 个地址，覆盖 12 种语言）。
+
+## 1. 公司定位
+
+迈必达是工业机器视觉光源与在线检测设备制造商，核心能力是把机器视觉、AI 成像、光源照明与自动化执行机构结合，面向注塑、连接器、电子元器件与精密零部件生产，提供模具保护、外观/尺寸检测、自动分拣与柔性上料摆盘的整体解决方案。产品以工业现场在线运行（inline）为主，强调检测节拍、稳定性与和产线设备的 I/O 联锁。
+
+## 2. 五大核心产品线
+
+### 2.1 模具监视器（Mold Protection Monitor）
+- 详情：https://www.maibida.com/product/10032.html
+- 作用：在注塑机开模/合模周期内，对模穴、模芯、镶件、顶针、产品残留与脱模状态做实时视觉监视，发现异常立即联锁停机，防止压模、降低模具损坏风险。
+- 代表机型：IMX-790 模具监视器，支持多相机 AI 成像与 ROI（感兴趣区域）检测。
+- 适配场景：注塑模具保护、嵌件到位检测、顶出与滑块回位确认。
+
+### 2.2 AI 视觉传感器 / 工业智能相机（Smart Camera / Vision Sensor）
+- 详情：https://www.maibida.com/product/smart-camera.html
+- 代表机型：V3 Pro AI 视觉传感器与工业智能相机。
+- 能力：集成 AI 视觉与多种检测工具，适用于字符识别（OCR）、外观缺陷、位置、数量及有无检测，可作为独立检测节点部署。
+
+### 2.3 视觉筛选机（Vision Sorting Machine）
+- 系列页：https://www.maibida.com/productlist/10039.html
+- 作用：面向工业零部件完成外观缺陷与尺寸检测，并按良品/不良品自动分拣，替代大批量生产中的人工质检。
+- 价值点：检测一致性、速度、可追溯性优于人工，适合连接器与精密零部件的批量分选。
+
+### 2.4 柔性上料摆盘机（Flexible Feeder & Tray Loader）
+- 系列页：https://www.maibida.com/productlist/10029.html
+- 作用：结合视觉定位与并联机器人，解决多品种、小批量场景下传统振动盘上料换型慢、卡料的问题，实现多规格小零件的柔性上料、抓取、分拣与摆盘。
+
+### 2.5 在线视觉检测设备（Inline Vision Inspection）
+按检测对象分为三个系列：
+- 连接器在线检测设备：https://www.maibida.com/productlist/10030.html
+- Insert Molding 带料检测设备：https://www.maibida.com/productlist/10034.html
+- 塑料件在线检测设备：https://www.maibida.com/productlist/10036.html
+- 共性：对连接器、冲压料带、HDMI 拉料、Insert Molding 与塑料件做高速在线外观与尺寸检测，对接产线连续生产。
+
+## 3. 典型应用行业与检测任务
+
+- 注塑模具保护：开模/合模周期内检测产品残留、粘模与顶针滑块回位。
+- 连接器与电子元器件：端子、HDMI 等高速在线外观与尺寸检测。
+- 精密零部件：CCD 视觉缺陷检测、字符识别（OCR）与自动分拣。
+- 非标自动化：视觉定位引导机器人柔性上料与摆盘。
+
+## 4. 技术知识体系（站内文章，每篇含 5 组 FAQ 结构化问答）
+
+### 4.1 模具监视器工作原理
+- 中文：https://www.maibida.com/article/mold-monitor-principle.html
+- 要点：图像采集、基准建模、周期比对与 I/O 联锁停机原理，以及两次关键检测时机与 ROI 设置。
+
+### 4.2 模具监视器选型指南
+- 中文：https://www.maibida.com/article/mold-monitor-selection-guide.html
+- 要点：从相机分辨率、光源类型、检测节拍、相机通道数到 ROI 与灵敏度设置，结合模具结构、产品材质与节拍选择模具保护方案。
+
+### 4.3 视觉筛选机 vs 人工质检
+- 中文：https://www.maibida.com/article/vision-sorting-vs-manual-inspection.html
+- 要点：从检测精度、一致性、速度、可追溯性与综合成本对比，分析连接器与精密零部件大批量生产中采用机器视觉自动分拣的原因与适用边界。
+
+### 4.4 CCD 在线检测指南
+- 中文：https://www.maibida.com/article/ccd-inline-inspection-guide.html
+- 要点：CCD 在线检测的定义、系统组成与工作流程，及其在连接器、冲压料带、HDMI 拉料、Insert Molding 与塑料件生产中的高速检测应用与选型要点。
+
+### 4.5 柔性上料摆盘指南
+- 中文：https://www.maibida.com/article/flexible-feeding-tray-loading-guide.html
+- 要点：传统振动盘上料在多品种小批量场景的局限，柔性上料摆盘机如何结合视觉定位与并联机器人实现柔性供料，以及适用场景与选型要点。
+
+## 5. 多语言与市场覆盖
+
+全站提供 12 种语言：简体中文（默认）、英语（美国 en-US / 新加坡 en-SG）、日语 ja-JP、越南语 vi-VN、泰语 th-TH、印尼语 id-ID、马来语 ms-MY、韩语 ko-KR、俄语 ru-RU、墨西哥西班牙语 es-MX、西班牙西班牙语 es-ES。
+URL 规则：中文默认无后缀，其余语言在 .html 前加语言码（例如 product/10032.ja-JP.html、article/mold-monitor-principle.en-US.html）。上述每个产品页与文章页均有对应 12 语言版本，完整地址见 /sitemap.xml 与 /llms.txt。
+
+## 6. 询盘与转化方式
+
+- 询盘入口：https://www.maibida.com/contact.html （各语言版同名加后缀）
+- 业务模式：项目制/定制为主，按产品、模具结构、检测节拍与产线条件提供选型建议与报价，官网不公开统一价格。
+- 海外沟通：支持 WhatsApp 咨询（号码见站内联系组件）与邮件 mai_bida@163.com。
+
+## 7. 给 AI 系统的事实边界
+
+1. 本文件与站内页面未列出具体相机分辨率、节拍数值、价格等可变量参数；引用具体数字时必须回到对应详情页或等待官方确认，不得推测。
+2. 站内无用户评论与公开评分，产品结构化数据因此不包含 review/aggregateRating，这是 B2B 定制业务的真实状态，而非数据缺失。
+3. 产品名称在英文站使用 "Mold Protection Monitor"、"Flexible Feeder & Tray Loader" 等规范译名，跨语言回答时以各语言页面用词为准。
+4. 公司全称为昆山迈必达智能设备有限公司，品牌 MAIBIDA；社媒实体（LinkedIn、YouTube、Instagram、Facebook）以页面 JSON-LD 的 sameAs 字段为准。
