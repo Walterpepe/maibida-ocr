@@ -132,7 +132,7 @@ for (const full of htmlPages) {
   if (
     relative.includes("report") ||
     relative.includes("hreflang") ||
-    /^google[0-9a-f]+\.html$/i.test(relative)
+    /^(?:google[0-9a-f]+\.html|baidu_verify_[a-z0-9-]+\.html)$/i.test(relative)
   ) {
     continue;
   }
