@@ -1,9 +1,9 @@
 /* MAIBIDA brand color tokens (变量化迁移，值与原 hex 严格一致，零视觉变化) */
 :root{
-  --brand-green-bright:#009944;
-  --brand-green:#087b3d;
-  --brand-green-dark:#0a6b35;
-  --brand-teal:#0e7268;
+  --brand-green-bright:#07804f;
+  --brand-green:#08734b;
+  --brand-green-dark:#065737;
+  --brand-teal:#147b87;
   --brand-green-alt:#138d3f;
   --brand-green-bright-2:#009b4e;
   --brand-green-bright-3:#0b9e0e;
@@ -31,3 +31,9 @@ body{margin:0;background:#f6f9f7;color:#26313a;font-family:Arial,"Microsoft YaHe
 .pl-icp{margin-left:12px !important}
 @media(max-width:640px){.pl-copy,.pl-icp{display:block}.pl-icp{margin-left:0 !important;margin-top:6px !important}}
 /* /MAIBIDA_FOOT_INLINE_V1 */
+
+/* Shared green corporate visual language for legal pages. */
+body{background:#f2f7f4;color:#203c36}
+.pl-head{border-top:3px solid var(--brand-green);border-bottom-color:#d7e3dd}
+.pl-main h1{padding-left:18px;border-left:4px solid var(--brand-green);color:#203c36}
+.pl-section{border-radius:4px;border-color:#d7e3dd;box-shadow:none}

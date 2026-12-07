@@ -216,3 +216,81 @@ body .syfabox2.case-empty { display: none; }
   .top .vp-language-switch summary::before, .top2 .vp-language-switch summary::before { content: "语言"; font-size: 11px; }
 }
 /* /MAIBIDA_MOBILE_HEADER_V1 */
+
+/* MAIBIDA green visual refresh. Presentation only; keep native menu and carousel states. */
+:root{
+  --brand-green:#08734b;
+  --brand-green-bright:#07804f;
+  --brand-green-dark:#065737;
+  --brand-green-alt:#08734b;
+  --brand-green-bright-2:#07804f;
+  --brand-green-bright-3:#07804f;
+  --brand-teal:#147b87;
+  --ui-ink:#203c36;
+  --ui-muted:#5b6d67;
+  --ui-line:#d7e3dd;
+  --ui-soft:#f2f7f4;
+}
+body{color:var(--ui-ink);font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}
+body>.top,body>.top2{background:#fff;border-top:3px solid var(--brand-green);border-bottom:1px solid var(--ui-line);box-shadow:0 3px 12px #173c2e08}
+body .vp-nav-menu summary,body .vp-language-switch summary{color:var(--ui-ink)}
+body .vp-nav-menu[open] .T-nav,body .vp-language-switch nav,body .wa-consult-panel{border-color:var(--ui-line);border-radius:4px;box-shadow:0 12px 28px #173c2e1a}
+body .top .vp-contact-link,body .top2 .vp-contact-link,body .wa-consult-trigger{border-radius:3px}
+body .top .vp-contact-link:hover,body .top2 .vp-contact-link:hover{background:var(--brand-green-dark)}
+body .home-seo{padding:52px 24px 64px;background:#fff;color:var(--ui-ink)}
+body .home-seo-inner{width:min(1240px,100%)}
+body .home-seo-head{max-width:940px;margin:0 auto 32px;text-align:center}
+body .home-seo-head h2{color:var(--ui-ink);font-size:clamp(26px,3vw,40px);line-height:1.4;font-weight:700;margin-bottom:14px}
+body .home-seo-head p{font-size:16px;line-height:1.9;color:var(--ui-muted)}
+body .home-banner-carousel{border:1px solid var(--ui-line);border-radius:4px;background:var(--ui-soft)}
+body .home-banner-cta{background:var(--brand-green);color:#fff;border-radius:3px;box-shadow:none}
+body .home-banner-cta:hover{background:var(--brand-green-dark)}
+body .home-banner-thumb{border-radius:3px}
+body .home-advantages{gap:0;margin-top:36px;padding-top:28px;border-top:2px solid var(--brand-green)}
+body .home-advantage{text-align:left;padding:0 24px;border-right:1px solid var(--ui-line)}
+body .home-advantage:first-child{padding-left:0}
+body .home-advantage:last-child{border-right:0;padding-right:0}
+body .home-advantage strong{color:var(--brand-green);font-size:18px}
+body .home-advantage p{color:var(--ui-muted);line-height:1.8}
+body .home-product-card{border-radius:4px;background:#fff;border-color:var(--ui-line)}
+body .home-product-card img{background:var(--ui-soft)}
+body .home-product-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px #173c2e12}
+body .vision-page{--vp-blue:var(--brand-green);--vp-deep:var(--ui-ink);--vp-ink:var(--ui-ink);--vp-muted:var(--ui-muted);--vp-line:var(--ui-line);--vp-soft:var(--ui-soft)}
+body .fp-page{--fp-green:var(--brand-green);--fp-green-dark:var(--brand-green-dark);--fp-ink:var(--ui-ink);--fp-muted:var(--ui-muted);--fp-line:var(--ui-line);--fp-soft:var(--ui-soft)}
+body .vp-hero{background:linear-gradient(120deg,#f2f7f4,#edf5f4);border-bottom:1px solid var(--ui-line)}
+body .fp-page .fp-hero{background:#103d30}
+body .fp-lead,body .fp-stat span{color:#d0e3d9}
+body .fp-eyebrow-light{color:#9be2bd}
+body .fp-hero-media,body .fp-stat{border-radius:4px;border-color:#ffffff30}
+body .vp-btn,body .fp-btn,body .vp-ai-card,body .vp-app,body .fp-card{border-radius:4px}
+body .vp-head h2,body .fp-head h2{color:var(--ui-ink)}
+body .ocr-table-title:not(.green){background:var(--brand-green);color:#fff}
+body .ocr-table th,body .ocr-table td,body .fp-table th,body .fp-table td{border-color:var(--ui-line)}
+body .ocr-table th,body .fp-table th{background:#e9f2ed;color:var(--ui-ink)}
+body .ocr-table .label{background:var(--ui-soft)}
+body .article-faq details{border:1px solid var(--ui-line);border-radius:3px;background:#fff}
+body .article-faq summary{color:var(--brand-green)}
+body .syfabox2:not(.case-empty){background:#123e31;color:#fff}
+body .syfabox2 h3{color:#fff}
+body .foot{background:#10382d;color:#d5e4dc;border-top:4px solid var(--brand-green)}
+body .foot-main{gap:32px;padding-top:48px;padding-bottom:40px}
+body .foot-desc,body .foot .fc-line,body .foot-nav a{color:#d5e4dc}
+body .foot-nav h3,body .foot-nav h4,body .foot-contact h3,body .foot-contact h4{color:#fff}
+body .foot-nav a:hover{color:#a2e9c1}
+body .foot .eaoplc{background:#0c2c23;color:#bdcfc5;border-top:1px solid #ffffff20}
+body .float-sild a{background:var(--brand-green);border-radius:3px}
+body .vp-nav-menu summary:focus-visible,body .vp-language-switch summary:focus-visible,body .home-banner-thumb:focus-visible,body .home-banner-play:focus-visible,body .vp-btn:focus-visible,body .fp-btn:focus-visible{outline:3px solid var(--brand-teal);outline-offset:4px}
+@media(min-width:1000px){
+  body .top .clear.wrap,body .top2 .clear.wrap{max-width:1290px;padding:0 24px;gap:20px}
+  body .top .vp-language-switch,body .top2 .vp-language-switch{margin-left:24px}
+}
+@media(max-width:700px){
+  body .home-seo{padding:32px 16px 40px}
+  body .home-seo-head{margin-bottom:24px}
+  body .home-seo-head p{font-size:14px}
+  body .home-advantages{grid-template-columns:1fr;gap:18px;margin-top:24px;padding-top:24px}
+  body .home-advantage,body .home-advantage:first-child,body .home-advantage:last-child{padding:0 0 18px;border-right:0;border-bottom:1px solid var(--ui-line)}
+  body .home-advantage:last-child{padding-bottom:0;border-bottom:0}
+  body .foot-main{gap:24px;padding:32px 20px}
+}
+/* /MAIBIDA green visual refresh */
