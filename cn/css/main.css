@@ -3820,3 +3820,54 @@ table.cmp-table {
 	margin: 12px 0 0;
 	color: #3d4a54;
 }
+
+/* 相关推荐内链模块 */
+.related-links {
+	margin: 36px auto 8px;
+}
+.related-title {
+	font-size: 20px;
+	font-weight: 700;
+	color: #17352a;
+	margin: 0 0 16px;
+}
+.related-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 14px;
+}
+a.related-card {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 16px 18px;
+	background: #fff;
+	border: 1px solid #d7e3dd;
+	border-radius: 12px;
+	text-decoration: none;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+a.related-card:hover {
+	border-color: var(--brand-green);
+	box-shadow: 0 2px 12px rgba(8, 123, 61, 0.12);
+}
+.related-type {
+	font-size: 12px;
+	font-weight: 700;
+	color: var(--brand-green);
+	letter-spacing: 0.5px;
+}
+.related-name {
+	font-size: 15px;
+	font-weight: 500;
+	color: #18232b;
+	line-height: 1.5;
+}
+@media (max-width: 640px) {
+	.related-grid {
+		grid-template-columns: 1fr;
+	}
+	a.related-card {
+		padding: 14px 16px;
+	}
+}
