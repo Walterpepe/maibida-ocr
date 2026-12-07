@@ -129,7 +129,13 @@ const htmlPages = walk(ROOT);
 const globalIssues = [];
 for (const full of htmlPages) {
   const relative = path.relative(ROOT, full).split(path.sep).join("/");
-  if (relative.includes("report") || relative.includes("hreflang")) continue;
+  if (
+    relative.includes("report") ||
+    relative.includes("hreflang") ||
+    /^(?:google[0-9a-f]+\.html|baidu_verify_[a-z0-9-]+\.html)$/i.test(relative)
+  ) {
+    continue;
+  }
   const text = fs.readFileSync(full, "utf8");
   if (!/<html\b[^>]*\blang="[^"]+"/i.test(text)) globalIssues.push(`${relative}: lang`);
   if (!/<meta\b[^>]*\bname="viewport"/i.test(text)) globalIssues.push(`${relative}: viewport`);
