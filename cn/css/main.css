@@ -3871,3 +3871,122 @@ a.related-card:hover {
 		padding: 14px 16px;
 	}
 }
+
+/* 10032 嵌入技术文章：模具监视与良品率 */
+.yield-article {
+	max-width: 880px;
+	margin: 56px auto 24px;
+	padding: 40px 44px;
+	background: #fff;
+	border: 1px solid #e3ebe7;
+	border-radius: 16px;
+	color: #26313a;
+	font-size: 16px;
+	line-height: 1.9;
+}
+.yield-eyebrow {
+	color: var(--brand-green);
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	margin: 0 0 12px;
+}
+.yield-title {
+	font-size: clamp(25px, 3vw, 34px);
+	line-height: 1.35;
+	color: #18232b;
+	margin: 0 0 24px;
+}
+.yield-h2 {
+	font-size: 22px;
+	color: #18232b;
+	margin: 38px 0 14px;
+	padding-left: 12px;
+	border-left: 5px solid var(--brand-green);
+	line-height: 1.5;
+}
+.yield-h3 {
+	font-size: 18px;
+	color: var(--brand-green);
+	margin: 26px 0 10px;
+	line-height: 1.6;
+}
+.yield-article p {
+	margin: 0 0 16px;
+}
+.yield-note {
+	color: #5f6b64;
+	font-size: 14px;
+	background: #f5f9f6;
+	border-left: 3px solid #c7dccf;
+	padding: 10px 14px;
+	border-radius: 0 8px 8px 0;
+}
+.yield-list {
+	margin: 0 0 18px;
+	padding-left: 24px;
+}
+.yield-list li {
+	margin: 7px 0;
+}
+.yield-tldr {
+	background: #f2f8f4;
+	border: 1px solid #cfe3d6;
+	border-radius: 12px;
+	padding: 18px 22px;
+	margin: 0 0 28px;
+}
+.yield-tldr-head {
+	font-weight: 700;
+	color: var(--brand-green-dark);
+	margin: 0 0 10px !important;
+}
+.yield-tldr ul {
+	margin: 0;
+	padding-left: 22px;
+}
+.yield-tldr li {
+	margin: 6px 0;
+	font-size: 15px;
+}
+.yield-caption {
+	text-align: center;
+	color: #6b7670;
+	font-size: 14px;
+	margin: 10px 0 20px !important;
+}
+.yield-table-wrap {
+	overflow-x: auto;
+	margin: 0 0 24px;
+}
+.yield-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+	line-height: 1.7;
+	min-width: 560px;
+}
+.yield-table th,
+.yield-table td {
+	border: 1px solid #dce5e0;
+	padding: 10px 12px;
+	text-align: left;
+	vertical-align: top;
+}
+.yield-table thead th {
+	background: #f0f6f2;
+	color: #17352a;
+	font-weight: 700;
+}
+.yield-table tbody tr:nth-child(even) td {
+	background: #fbfdfb;
+}
+@media (max-width: 640px) {
+	.yield-article {
+		margin: 32px auto 16px;
+		padding: 24px 18px;
+		border-radius: 12px;
+	}
+	.yield-h2 { font-size: 19px; }
+	.yield-h3 { font-size: 16px; }
+}
