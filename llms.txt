@@ -130,3 +130,14 @@
 - [俄语] https://www.maibida.com/article/flexible-feeding-tray-loading-guide.ru-RU.html
 - [西班牙语（墨西哥）] https://www.maibida.com/article/flexible-feeding-tray-loading-guide.es-MX.html
 - [西班牙语（西班牙）] https://www.maibida.com/article/flexible-feeding-tray-loading-guide.es-ES.html
+
+## 产品页深度文章：模具监视如何真正提升产线良品率
+
+全文嵌入模具监视器产品页，含 TL;DR、6 章正文、管理价值表与选型七维表，不是独立文章 URL。
+
+- 中文：https://www.maibida.com/product/10032.html#yield-title
+- English: https://www.maibida.com/product/10032.en-US.html#yield-title
+- 日本語: https://www.maibida.com/product/10032.ja-JP.html#yield-title
+- 其余语言：在 10032 产品页 URL 的 `.html` 前替换语言码（es-ES、es-MX、id-ID、ko-KR、ms-MY、ru-RU、th-TH、vi-VN、en-SG），锚点均为 `#yield-title`。
+
+核心结论：模具监视对良品率的主要价值是缩短异常暴露时间、减少连续不良与模具损伤；应按检测项目、相机与光源、节拍、报警停机联动、数据追溯、换模维护和试点验收七个维度选型，并用同一模具、相近班次和固定统计口径验证误报、漏报、停机及不良变化。

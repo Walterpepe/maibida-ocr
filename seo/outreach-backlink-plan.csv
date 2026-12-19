@@ -1,0 +1,19 @@
+﻿priority,type,candidate,url,fit,outreach_angle,DR_status,verification_status,owner,status
+P1,行业媒体,MoldMaking Technology,https://www.moldmakingtechnology.com/,模具制造与注塑决策者,投稿：合模前如何识别残留/镶件/顶针异常并减少连续不良,待Ahrefs核验,官网可访问但脚本探测403;需浏览器核实编辑投稿入口,待指定,未联系
+P1,行业媒体,Plastics News,https://www.plasticsnews.com/,塑料加工与注塑产业,行业趋势文章：视觉模具保护从防压模到过程追溯,待核验,需人工确认投稿/广告与编辑政策,待指定,未联系
+P1,行业媒体,Injection Molding Magazine,https://www.injectionmoldingmagazine.com/,注塑工艺与自动化,技术文章：模具监视试点的误报漏报与验收口径,待核验,自动连接失败;需浏览器确认网站现状,待指定,未联系
+P1,质量/视觉媒体,Quality Magazine,https://www.qualitymag.com/,质量检测与工业视觉,案例型投稿：在线视觉检测如何形成闭环质量数据,待核验,需确认 contributed content 规则,待指定,未联系
+P1,机器视觉媒体,Vision Systems Design,https://www.vision-systems.com/,机器视觉工程师,技术文章：多相机模具检测的视角/光源/节拍设计,待核验,需确认编辑联系方式与投稿规则,待指定,未联系
+P2,工业自动化媒体,Automation World,https://www.automationworld.com/,自动化与产线集成,文章：模具监视与注塑机/机器人联锁的时序设计,待核验,需确认投稿政策,待指定,未联系
+P2,B2B目录,Thomasnet,https://www.thomasnet.com/,北美工业采购目录,提交公司与 Mold Protection Monitor 产品资料,待核验,脚本403;需浏览器访问并确认免费收录流程,待指定,未提交
+P2,B2B目录,Europages,https://www.europages.com/,欧洲B2B采购目录,创建/认领企业页并完善多语言产品,待核验,可访问(202);需确认免费/付费方案,待指定,未提交
+P2,B2B目录,Kompass,https://www.kompass.com/,全球企业目录,核对/认领公司资料与产品分类,待核验,脚本403;需浏览器确认,待指定,未提交
+P2,B2B目录,IQS Directory,https://www.iqsdirectory.com/,美国工业设备采购目录,提交模具保护/视觉检测产品,待核验,脚本403;需确认收录费用,待指定,未提交
+P2,行业协会/展会,国内模具与注塑行业协会及展会名录,待筛选,相关行业反向链接,争取参展商/会员/供应商名录链接,待核验,需按目标市场筛选真实协会与展会;不购买垃圾目录,待指定,未开始
+P1,记者提问,SourceBottle,https://www.sourcebottle.com/,记者与专家来源平台,订阅 manufacturing/plastics/engineering 提问;提供真实技术观点,不适用,可访问200;需注册并核对当前免费规则,待指定,未注册
+P1,记者提问,Qwoted,https://qwoted.com/,记者与品牌专家匹配,完善专家档案;回应注塑/机器视觉/制造业问题,不适用,脚本403;需浏览器和账户核实,待指定,未注册
+P2,记者提问,Connectively（原HARO）,https://connectively.us/,记者来源匹配,仅在平台当前仍开放且符合预算时评估,不适用,平台状态需重新核验;不沿用旧HARO地址,待指定,待核验
+P2,软文/客座,cnhao.tech 模具监视专题,https://cnhao.tech/mold-monitor/,中文行业内容与潜在合作,先分析其内容与外链方式;探讨真实技术投稿/合作而非购买低质链接,待核验,用户提供;需确认站长、相关性与收费,待指定,未联系
+P3,社媒/视频,YouTube @WenYu-m4l,https://www.youtube.com/@WenYu-m4l,自有产品演示渠道,发布真实试机/检测流程并在简介链接10032,自有资产,频道已在网站sameAs;内容制作待排期,待指定,未发布
+P3,社媒/企业页,LinkedIn Company Page,https://www.linkedin.com/,B2B品牌与外链,建企业页并完善官网链接;替换个人主页sameAs,自有资产,需公司账户与管理权限,待指定,未完成
+P3,社媒/企业页,Facebook Page,https://www.facebook.com/,企业主页,建立企业Page替换个人profile链接,自有资产,需公司账户与管理权限,待指定,未完成

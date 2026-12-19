@@ -1,0 +1,27 @@
+﻿market,page,primary_keyword,secondary_keywords,intent,current_status,next_action,priority
+zh-CN,index.html,模具监视器,模具保护器;模具监控器;注塑机模具保护;模内监控;CCD视觉检测;模具监视器厂家;防止压模;镶件检测;顶针复位检测,商业调查+厂家采购,TDK已优化,保持首页主词；用产品页和案例承接功能长尾,P0
+zh-CN,product/10032.html,模具监视器,模具保护器;模具监控器;注塑机模具保护;注塑模具监视器;模内监控;防止压模;模具损坏;镶件检测;顶针复位检测;产品残留检测,产品选型+高购买意图,TDK/H1/定义区/Product JSON-LD/图片alt/12语言文章已优化,补充真实案例与试样数据；不虚构识别率和良率承诺,P0
+zh-CN,article/mold-monitor-selection-guide.html,模具监视器怎么选,模具保护系统选型;相机分辨率;检测节拍;ROI灵敏度;多相机;最好的模具保护系统,信息收集+商业调查,已补场景选型与最佳产品判断章节及FAQ,部署后请求收录；后续补真实对比测试,P1
+zh-CN,article/mold-monitor-principle.html,模具监视器工作原理,注塑模具保护;模内监控;合模前检测;顶出后检测;联锁停机,信息收集,已有指南,首段与内链自然使用模具保护系统；不堆砌,P2
+zh-CN,productlist/10030.html,连接器在线检测设备,冲压料带检测;端子外观检测;毛刺检测;尺寸检测;连接器视觉检测,产品+场景,FAQ与相关内链已有,补真实样件图与检测项目表,P1
+zh-CN,productlist/10034.html,Insert Molding带料检测设备,单双四料带检测;同心度;缺料;变形;毛刺,产品+场景,FAQ与相关内链已有,补中文术语与英文对应表,P2
+zh-CN,productlist/10036.html,塑料件在线检测设备,注塑件外观检测;16穴检测;缺料;MES追溯;机械手分拣,产品+场景,FAQ与相关内链已有,补MES接口字段与实施边界（需技术确认）,P2
+zh-CN,productlist/10039.html,视觉筛选机,视觉分选机;外观缺陷检测;尺寸检测;自动分拣;0.0007mm,产品+采购,FAQ与相关内链已有,精度表述保留以选型和试样为准,P1
+zh-CN,productlist/10029.html,柔性上料机器人,柔性供料;视觉定位;并联机器人;摆盘;多品种小批量,产品+采购,FAQ与相关内链已有,补换型时间与实际物料案例（需真实数据）,P2
+zh-CN,product/smart-camera.html,AI视觉传感器,智能相机;OCR;外观缺陷;有无检测;字符识别,产品+场景,FAQ与相关内链已有,alt其他语言后续按英文语义同步,P2
+en-US,index.en-US.html,mold protection monitor,mold monitoring system;vision inspection;injection molding automation,commercial investigation,TDK已优化,Keep homepage broad; send product intent to 10032,P0
+en-US,product/10032.en-US.html,mold protection monitor,mold protector;mold protection device;mold protection system;injection mold protection;injection molding machine;vision mold protection;mold cavity monitoring;mold crash prevention;prevent mold damage;IMX-790;IMX-760,product+high purchase intent,TDK/H1/definition/Product JSON-LD/alt/Article optimized,Add verified application case data and downloadable spec sheet,P0
+en-US,article/mold-monitor-selection-guide.en-US.html,how to choose a mold protection monitor,best mold protection system;mold monitor selection;camera channels;lighting;cycle time;ROI;false alarms,commercial investigation,scenario-based buying section and FAQ added,Request indexing after deployment; build backlinks to this guide,P1
+en-US,article/mold-monitor-principle.en-US.html,how a mold monitor works,injection mold protection;cavity inspection;part removal verification;ejector pin return;interlock,information,existing guide,Add contextual links to selection section and 10032 with varied anchors,P2
+en-US,productlist/10039.en-US.html,vision sorting machine,machine vision sorting;appearance inspection;dimensional measurement;automatic defect sorting,product+purchase,FAQ and internal links exist,Optimize long alt and add verified sample outcomes,P1
+en-US,product/smart-camera.en-US.html,AI vision sensor,smart camera;OCR;presence detection;appearance defect inspection,product+scenario,FAQ and internal links exist,Keep separate from IMX model terms,P2
+en-SG,product/10032.en-SG.html,mould protection monitor,mould monitor;mould protection system;mold protection monitor (US variant),product+purchase,Article/FAQ/alt localized; British spelling only in selected existing copy,Use mould naturally in future SG copy; do not stuff both variants,P1
+es-ES,product/10032.es-ES.html,monitor de protección de moldes,sistema de protección de moldes;protección de moldes por visión;inspección de cavidades,product+purchase,FAQ and translated yield article exist,Native review of technical wording recommended,P2
+es-MX,product/10032.es-MX.html,monitor de protección de moldes,protección de moldes en inyección;moldes;inspección de cavidades,product+purchase,FAQ and translated yield article exist,Use Mexican industrial wording in future updates,P2
+ja-JP,product/10032.ja-JP.html,金型監視装置,金型保護;射出成形;金型異常;残留検査;突き出しピン,product+purchase,FAQ and translated yield article exist,Native review recommended,P2
+ko-KR,product/10032.ko-KR.html,금형 감시 장치,금형 보호;사출 성형;잔류물 검사;이젝터 핀;인서트,product+purchase,FAQ and translated yield article exist,Native review recommended,P2
+ru-RU,product/10032.ru-RU.html,монитор защиты пресс-формы,система защиты пресс-формы;контроль гнёзд;толкатели;вставки,product+purchase,FAQ and translated yield article exist,Native review recommended,P2
+th-TH,product/10032.th-TH.html,มอนิเตอร์ป้องกันแม่พิมพ์,ตรวจสอบแม่พิมพ์;สิ่งตกค้าง;พินดีด;ชิ้นส่วนแทรก,product+purchase,FAQ and translated yield article exist,Native review recommended,P2
+vi-VN,product/10032.vi-VN.html,thiết bị giám sát khuôn,bảo vệ khuôn;ép phun;kiểm tra cặn sót;chốt đẩy;insert,product+purchase,FAQ and translated yield article exist,Native review recommended,P2
+id-ID,product/10032.id-ID.html,monitor perlindungan cetakan,sistem perlindungan cetakan;inspeksi rongga;pin ejektor;insert,product+purchase,FAQ and translated yield article exist,Native review recommended,P2
+ms-MY,product/10032.ms-MY.html,monitor perlindungan acuan,sistem perlindungan acuan;pemeriksaan rongga;pin ejektor;sisipan,product+purchase,FAQ and translated yield article exist,Native review recommended,P2
