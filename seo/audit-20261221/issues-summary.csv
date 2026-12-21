@@ -1,0 +1,8 @@
+﻿category,issue,affected_rows
+Meta Description,description-over-165-chars,31
+Page Titles,title-over-65-chars,31
+Meta Description,duplicate-description,22
+Page Titles,duplicate-title,22
+Meta Description,missing-description,3
+H1,missing,2
+Page Titles,missing-title,2
