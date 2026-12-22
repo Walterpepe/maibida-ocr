@@ -128,6 +128,145 @@
 .ocr-spec-table.lang-en tbody th { font-size: .94em; }
 .ocr-spec-table.lang-en .ocr-spec-model { font-size: 1.05cqw; }
 
+/* Purchase decision modules: model shortlist and pilot acceptance. */
+#selection,
+#specifications,
+#pilot-checklist { scroll-margin-top: 90px; }
+.mb-intro-actions { margin: 18px 0 4px; }
+.mb-buying,
+.mb-pilot {
+  margin: 34px auto 0;
+  color: #26332d;
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  line-height: 1.7;
+  text-align: left;
+}
+.mb-buying {
+  padding: 26px 28px;
+  border: 1px solid #dbe8e0;
+  border-top: 3px solid var(--brand-green, #08734b);
+  border-radius: 6px;
+  background: #f8fbf9;
+}
+.mb-buying h2,
+.mb-pilot h2 {
+  margin: 0 0 10px;
+  color: #173c2e;
+  font-size: 26px;
+  line-height: 1.35;
+}
+.mb-buying h3,
+.mb-pilot h3 {
+  margin: 20px 0 8px;
+  color: #173c2e;
+  font-size: 18px;
+}
+.mb-eyebrow {
+  margin: 0 0 6px;
+  color: var(--brand-green, #08734b);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.mb-lead { margin: 0 0 16px; }
+.mb-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.mb-table-scroll:focus-visible { outline: 3px solid rgba(8, 115, 75, .35); outline-offset: 3px; }
+.mb-model-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 14px;
+}
+.mb-model-table th,
+.mb-model-table td {
+  padding: 11px 13px;
+  border: 1px solid #d8e2dc;
+  text-align: left;
+  vertical-align: top;
+}
+.mb-model-table thead th { background: #eaf4ee; color: #173c2e; }
+.mb-model-table tbody th { width: 17%; background: #f3f6f4; }
+.mb-model-table .mb-primary { color: var(--brand-green-dark, #065737); font-weight: 700; }
+.mb-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.mb-button {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid var(--brand-green, #08734b);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--brand-green, #08734b);
+  font-weight: 700;
+  text-decoration: none;
+}
+.mb-button:hover,
+.mb-button:focus { background: #eaf4ee; color: var(--brand-green-dark, #065737); }
+.mb-button-primary { background: var(--brand-green, #08734b); color: #fff; }
+.mb-button-primary:hover,
+.mb-button-primary:focus { background: var(--brand-green-dark, #065737); color: #fff; }
+.mb-note { margin: 12px 0 0; color: #5c6871; font-size: 13px; }
+.mb-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+.mb-details h3 { margin-top: 0; }
+.mb-clean-list { margin: 8px 0 0; padding-left: 20px; }
+.mb-clean-list li + li { margin-top: 5px; }
+.mb-pilot {
+  padding: 26px 28px;
+  border: 1px solid #e1e6e3;
+  border-radius: 6px;
+  background: #fff;
+}
+.mb-pilot-intro { max-width: 900px; margin: 0 0 16px; }
+.mb-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: mb-check;
+}
+.mb-checklist li {
+  position: relative;
+  min-width: 0;
+  padding: 14px 16px 14px 48px;
+  border: 1px solid #e1e8e3;
+  border-radius: 5px;
+  background: #fafcfb;
+  counter-increment: mb-check;
+}
+.mb-checklist li::before {
+  content: counter(mb-check);
+  position: absolute;
+  left: 15px;
+  top: 14px;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  background: #eaf4ee;
+  color: var(--brand-green, #08734b);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 23px;
+  text-align: center;
+}
+.mb-checklist strong { display: block; margin-bottom: 3px; color: #173c2e; }
+.mb-pilot .mb-actions { margin-top: 20px; }
+@media (max-width: 767px) {
+  .mb-buying,
+  .mb-pilot { margin-top: 24px; padding: 20px 16px; }
+  .mb-buying h2,
+  .mb-pilot h2 { font-size: 22px; }
+  .mb-details,
+  .mb-checklist { grid-template-columns: 1fr; }
+  .mb-actions .mb-button { width: 100%; text-align: center; }
+}
+
 /* Legacy AOS fade must not hide selectable, indexable text. */
 .aos-init:has(.ocr-spec-table),
 .aos-animate:has(.ocr-spec-table) {
