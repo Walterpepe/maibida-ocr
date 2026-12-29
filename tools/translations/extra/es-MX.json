@@ -1,7 +1,7 @@
 [
  {
   "id": "e0000",
-  "text": "1000M en azul, 100M en blanco, rojo en caso de falla"
+  "text": "1000M en azul, 100M en verde, rojo en caso de falla"
  },
  {
   "id": "e0001",
@@ -9,7 +9,7 @@
  },
  {
   "id": "e0002",
-  "text": "Pantalla táctil capacitiva de 13.3 pulgadas"
+  "text": "Pantalla táctil capacitiva de 14 pulgadas"
  },
  {
   "id": "e0003",
@@ -285,7 +285,7 @@
  },
  {
   "id": "e0071",
-  "text": "Blanco en espera, azul en funcionamiento, rojo en alarma"
+  "text": "Azul en espera, verde en funcionamiento, rojo en alarma"
  },
  {
   "id": "e0072",

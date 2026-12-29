@@ -1,7 +1,7 @@
 [
  {
   "id": "e0000",
-  "text": "Blue for 1000M, white for 100M, red for fault"
+  "text": "Blue for 1000M, green for 100M, red for fault"
  },
  {
   "id": "e0001",
@@ -9,7 +9,7 @@
  },
  {
   "id": "e0002",
-  "text": "13.3-inch capacitive touchscreen"
+  "text": "14-inch capacitive touchscreen"
  },
  {
   "id": "e0003",
@@ -285,7 +285,7 @@
  },
  {
   "id": "e0071",
-  "text": "White in standby, blue in operation, red on alarm"
+  "text": "Blue in standby, green in operation, red on alarm"
  },
  {
   "id": "e0072",
